@@ -2,21 +2,21 @@
   "services": [
     {
       "label": "رفع سرعة راوتر WE (سيرفر خاص)",
-      "link": "vless://164245b8-3d39-48f4-892b-9845252e0665@YOUR-WORKER-DOMAIN:443?encryption=none&security=tls&sni=ekb.eg&fp=chrome&type=ws&host=YOUR-WORKER-DOMAIN&path=%2F#Falcon-WE-Router",
+      "link": "vless://164245b8-3d39-48f4-892b-9845252e0665@https://falcon-vless.marawanelhitawy13.workers.dev/:443?encryption=none&security=tls&sni=ekb.eg&fp=chrome&type=ws&host=https://falcon-vless.marawanelhitawy13.workers.dev/&path=%2F#Falcon-WE-Router",
       "category": "router",
       "provider": "WE",
       "description": "راوتر وي - تحديث تلقائي"
     },
     {
       "label": "تحويل باقة البلايستيشن WE",
-      "link": "vless://164245b8-3d39-48f4-892b-9845252e0665@YOUR-WORKER-DOMAIN:443?encryption=none&security=tls&sni=ea.com&fp=chrome&type=ws&host=YOUR-WORKER-DOMAIN&path=%2F#Falcon-WE-PS",
+      "link": "vless://164245b8-3d39-48f4-892b-9845252e0665@https://falcon-vless.marawanelhitawy13.workers.dev/:443?encryption=none&security=tls&sni=ea.com&fp=chrome&type=ws&host=https://falcon-vless.marawanelhitawy13.workers.dev/&path=%2F#Falcon-WE-PS",
       "category": "other",
       "provider": "WE",
       "description": "باقة بلايستيشن وي"
     },
     {
       "label": "راوتر اتصالات (Speedtest)",
-      "link": "vless://164245b8-3d39-48f4-892b-9845252e0665@YOUR-WORKER-DOMAIN:443?encryption=none&security=tls&sni=www.speedtest.com&fp=chrome&type=ws&host=YOUR-WORKER-DOMAIN&path=%2F#Falcon-Etisalat",
+      "link": "vless://164245b8-3d39-48f4-892b-9845252e0665@https://falcon-vless.marawanelhitawy13.workers.dev/:443?encryption=none&security=tls&sni=www.speedtest.com&fp=chrome&type=ws&host=https://falcon-vless.marawanelhitawy13.workers.dev/&path=%2F#Falcon-Etisalat",
       "category": "router",
       "provider": "Etisalat",
       "description": "راوتر اتصالات"
